@@ -1,0 +1,584 @@
+0000000100001e80 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E>:
+100001e80: ff 83 05 d1 	sub	sp, sp, #352
+100001e84: fc 6f 14 a9 	stp	x28, x27, [sp, #320]
+100001e88: fd 7b 15 a9 	stp	x29, x30, [sp, #336]
+100001e8c: fd 43 05 91 	add	x29, sp, #336
+100001e90: e0 27 00 f9 	str	x0, [sp, #72]
+100001e94: e1 2b 00 f9 	str	x1, [sp, #80]
+100001e98: e2 2f 00 f9 	str	x2, [sp, #88]
+100001e9c: e3 33 00 f9 	str	x3, [sp, #96]
+100001ea0: e0 57 00 f9 	str	x0, [sp, #168]
+100001ea4: e1 5b 00 f9 	str	x1, [sp, #176]
+100001ea8: a2 83 16 f8 	stur	x2, [x29, #-152]
+100001eac: a3 03 17 f8 	stur	x3, [x29, #-144]
+100001eb0: 00 00 80 d2 	mov	x0, #0
+100001eb4: 08 80 80 52 	mov	w8, #1024
+100001eb8: e1 03 08 aa 	mov	x1, x8
+100001ebc: fe 04 00 94 	bl	0x1000032b4 <__ZN63_$LT$I$u20$as$u20$core..iter..traits..collect..IntoIterator$GT$9into_iter17hfcfff7b0266e0e24E>
+100001ec0: e0 37 00 f9 	str	x0, [sp, #104]
+100001ec4: e1 3b 00 f9 	str	x1, [sp, #112]
+100001ec8: 01 00 00 14 	b	0x100001ecc <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x4c>
+100001ecc: e0 a3 01 91 	add	x0, sp, #104
+100001ed0: f0 04 00 94 	bl	0x100003290 <__ZN4core4iter5range101_$LT$impl$u20$core..iter..traits..iterator..Iterator$u20$for$u20$core..ops..range..Range$LT$A$GT$$GT$4next17h6a23869d7432d534E>
+100001ed4: e0 3f 00 f9 	str	x0, [sp, #120]
+100001ed8: e1 43 00 f9 	str	x1, [sp, #128]
+100001edc: e8 3f 40 f9 	ldr	x8, [sp, #120]
+100001ee0: 88 01 00 36 	tbz	w8, #0, 0x100001f10 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x90>
+100001ee4: 01 00 00 14 	b	0x100001ee8 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x68>
+100001ee8: e9 43 40 f9 	ldr	x9, [sp, #128]
+100001eec: e9 1f 00 f9 	str	x9, [sp, #56]
+100001ef0: a9 83 17 f8 	stur	x9, [x29, #-136]
+100001ef4: 08 04 80 52 	mov	w8, #32
+100001ef8: ea 03 08 aa 	mov	x10, x8
+100001efc: 28 7d ca 9b 	umulh	x8, x9, x10
+100001f00: 29 7d 0a 9b 	mul	x9, x9, x10
+100001f04: e9 23 00 f9 	str	x9, [sp, #64]
+100001f08: a8 01 00 b5 	cbnz	x8, 0x100001f3c <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0xbc>
+100001f0c: 05 00 00 14 	b	0x100001f20 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0xa0>
+100001f10: fd 7b 55 a9 	ldp	x29, x30, [sp, #336]
+100001f14: fc 6f 54 a9 	ldp	x28, x27, [sp, #320]
+100001f18: ff 83 05 91 	add	sp, sp, #352
+100001f1c: c0 03 5f d6 	ret
+100001f20: e8 23 40 f9 	ldr	x8, [sp, #64]
+100001f24: a8 03 18 f8 	stur	x8, [x29, #-128]
+100001f28: 08 81 00 b1 	adds	x8, x8, #32
+100001f2c: e8 1b 00 f9 	str	x8, [sp, #48]
+100001f30: e8 37 9f 1a 	cset	w8, hs
+100001f34: 88 07 00 37 	tbnz	w8, #0, 0x100002024 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x1a4>
+100001f38: 04 00 00 14 	b	0x100001f48 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0xc8>
+100001f3c: 20 02 00 f0 	adrp	x0, 0x100048000 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x1d8>
+100001f40: 00 60 0b 91 	add	x0, x0, #728
+100001f44: 48 d7 00 94 	bl	0x100037c64 <__ZN4core9panicking11panic_const24panic_const_mul_overflow17h6caeac3bf111b72cE>
+100001f48: e8 23 40 f9 	ldr	x8, [sp, #64]
+100001f4c: e9 1b 40 f9 	ldr	x9, [sp, #48]
+100001f50: ea 33 40 f9 	ldr	x10, [sp, #96]
+100001f54: eb 2f 40 f9 	ldr	x11, [sp, #88]
+100001f58: ab 83 18 f8 	stur	x11, [x29, #-120]
+100001f5c: aa 03 19 f8 	stur	x10, [x29, #-112]
+100001f60: a8 83 19 f8 	stur	x8, [x29, #-104]
+100001f64: a9 03 1a f8 	stur	x9, [x29, #-96]
+100001f68: a8 83 1b f8 	stur	x8, [x29, #-72]
+100001f6c: a9 03 1c f8 	stur	x9, [x29, #-64]
+100001f70: ab 83 1c f8 	stur	x11, [x29, #-56]
+100001f74: aa 03 1d f8 	stur	x10, [x29, #-48]
+100001f78: a9 83 1d f8 	stur	x9, [x29, #-40]
+100001f7c: a8 03 1e f8 	stur	x8, [x29, #-32]
+100001f80: 2a 01 08 eb 	subs	x10, x9, x8
+100001f84: e9 13 00 f9 	str	x9, [sp, #32]
+100001f88: e8 17 00 f9 	str	x8, [sp, #40]
+100001f8c: 03 02 00 54 	b.lo	0x100001fcc <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x14c>
+100001f90: 01 00 00 14 	b	0x100001f94 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x114>
+100001f94: e8 1b 40 f9 	ldr	x8, [sp, #48]
+100001f98: e9 33 40 f9 	ldr	x9, [sp, #96]
+100001f9c: ea 23 40 f9 	ldr	x10, [sp, #64]
+100001fa0: 0a 01 0a eb 	subs	x10, x8, x10
+100001fa4: aa 03 1b f8 	stur	x10, [x29, #-80]
+100001fa8: 2a 00 80 52 	mov	w10, #1
+100001fac: aa 83 1a f8 	stur	x10, [x29, #-88]
+100001fb0: aa 03 5b f8 	ldur	x10, [x29, #-80]
+100001fb4: ea 0b 00 f9 	str	x10, [sp, #16]
+100001fb8: aa 83 1e f8 	stur	x10, [x29, #-24]
+100001fbc: 09 01 09 eb 	subs	x9, x8, x9
+100001fc0: e8 0f 00 f9 	str	x8, [sp, #24]
+100001fc4: e8 00 00 54 	b.hi	0x100001fe0 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x160>
+100001fc8: 0b 00 00 14 	b	0x100001ff4 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x174>
+100001fcc: e1 13 40 f9 	ldr	x1, [sp, #32]
+100001fd0: e0 17 40 f9 	ldr	x0, [sp, #40]
+100001fd4: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x8c>
+100001fd8: 42 20 0c 91 	add	x2, x2, #776
+100001fdc: 0f d7 00 94 	bl	0x100037c18 <__ZN4core5slice5index22slice_index_order_fail17h1d9efe3670e787d1E>
+100001fe0: e1 33 40 f9 	ldr	x1, [sp, #96]
+100001fe4: e0 0f 40 f9 	ldr	x0, [sp, #24]
+100001fe8: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0xa0>
+100001fec: 42 20 0c 91 	add	x2, x2, #776
+100001ff0: 07 d7 00 94 	bl	0x100037c0c <__ZN4core5slice5index24slice_end_index_len_fail17h658aaf9fdfc67c91E>
+100001ff4: e1 0b 40 f9 	ldr	x1, [sp, #16]
+100001ff8: e8 2f 40 f9 	ldr	x8, [sp, #88]
+100001ffc: e9 23 40 f9 	ldr	x9, [sp, #64]
+100002000: 00 01 09 8b 	add	x0, x8, x9
+100002004: e8 23 02 91 	add	x8, sp, #136
+100002008: d3 fd ff 97 	bl	0x100001754 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E>
+10000200c: e9 2b 40 f9 	ldr	x9, [sp, #80]
+100002010: e8 1f 40 f9 	ldr	x8, [sp, #56]
+100002014: 09 01 09 eb 	subs	x9, x8, x9
+100002018: e8 07 00 f9 	str	x8, [sp, #8]
+10000201c: a3 00 00 54 	b.lo	0x100002030 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x1b0>
+100002020: 0c 00 00 14 	b	0x100002050 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x1d0>
+100002024: 20 02 00 d0 	adrp	x0, 0x100048000 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0xd8>
+100002028: 00 c0 0b 91 	add	x0, x0, #752
+10000202c: 01 d7 00 94 	bl	0x100037c30 <__ZN4core9panicking11panic_const24panic_const_add_overflow17h94929c018ac82f19E>
+100002030: e8 27 40 f9 	ldr	x8, [sp, #72]
+100002034: e9 1f 40 f9 	ldr	x9, [sp, #56]
+100002038: 08 15 09 8b 	add	x8, x8, x9, lsl #5
+10000203c: e0 83 c8 3c 	ldur	q0, [sp, #136]
+100002040: 00 01 80 3d 	str	q0, [x8]
+100002044: e0 83 c9 3c 	ldur	q0, [sp, #152]
+100002048: 00 05 80 3d 	str	q0, [x8, #16]
+10000204c: a0 ff ff 17 	b	0x100001ecc <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x4c>
+100002050: e1 2b 40 f9 	ldr	x1, [sp, #80]
+100002054: e0 07 40 f9 	ldr	x0, [sp, #8]
+100002058: 22 02 00 d0 	adrp	x2, 0x100048000 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x10c>
+10000205c: 42 80 0c 91 	add	x2, x2, #800
+100002060: 58 d6 00 94 	bl	0x1000379c0 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+
+
+00000001000016f4 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E>:
+1000016f4: ff 83 03 d1 	sub	sp, sp, #224
+1000016f8: f4 4f 0c a9 	stp	x20, x19, [sp, #192]
+1000016fc: fd 7b 0d a9 	stp	x29, x30, [sp, #208]
+100001700: fd 43 03 91 	add	x29, sp, #208
+100001704: a8 03 1a f8 	stur	x8, [x29, #-96]
+100001708: a0 83 1a f8 	stur	x0, [x29, #-88]
+10000170c: a1 03 1b f8 	stur	x1, [x29, #-80]
+100001710: a0 83 1d f8 	stur	x0, [x29, #-40]
+100001714: a1 03 1e f8 	stur	x1, [x29, #-32]
+100001718: 08 00 80 d2 	mov	x8, #0
+10000171c: 08 01 01 eb 	subs	x8, x8, x1
+100001720: 42 01 00 54 	b.hs	0x100001748 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x54>
+100001724: 01 00 00 14 	b	0x100001728 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x34>
+100001728: a9 03 5b f8 	ldur	x9, [x29, #-80]
+10000172c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001730: 08 01 40 39 	ldrb	w8, [x8]
+100001734: a8 c3 19 b8 	stur	w8, [x29, #-100]
+100001738: 28 00 80 52 	mov	w8, #1
+10000173c: 08 01 09 eb 	subs	x8, x8, x9
+100001740: e3 00 00 54 	b.lo	0x10000175c <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x68>
+100001744: 0e 00 00 14 	b	0x10000177c <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x88>
+100001748: a1 03 5b f8 	ldur	x1, [x29, #-80]
+10000174c: 00 00 80 d2 	mov	x0, #0
+100001750: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x178>
+100001754: 42 40 01 91 	add	x2, x2, #80
+100001758: 8a d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+10000175c: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001760: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001764: 08 05 40 39 	ldrb	w8, [x8, #1]
+100001768: e8 6b 00 b9 	str	w8, [sp, #104]
+10000176c: 48 00 80 52 	mov	w8, #2
+100001770: 08 01 09 eb 	subs	x8, x8, x9
+100001774: 03 01 00 54 	b.lo	0x100001794 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0xa0>
+100001778: 0f 00 00 14 	b	0x1000017b4 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0xc0>
+10000177c: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001780: 28 00 80 52 	mov	w8, #1
+100001784: e0 03 08 aa 	mov	x0, x8
+100001788: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x1b0>
+10000178c: 42 a0 01 91 	add	x2, x2, #104
+100001790: 7c d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001794: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001798: a8 83 5a f8 	ldur	x8, [x29, #-88]
+10000179c: 08 09 40 39 	ldrb	w8, [x8, #2]
+1000017a0: e8 67 00 b9 	str	w8, [sp, #100]
+1000017a4: 68 00 80 52 	mov	w8, #3
+1000017a8: 08 01 09 eb 	subs	x8, x8, x9
+1000017ac: 03 01 00 54 	b.lo	0x1000017cc <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0xd8>
+1000017b0: 0f 00 00 14 	b	0x1000017ec <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0xf8>
+1000017b4: a1 03 5b f8 	ldur	x1, [x29, #-80]
+1000017b8: 48 00 80 52 	mov	w8, #2
+1000017bc: e0 03 08 aa 	mov	x0, x8
+1000017c0: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x1e8>
+1000017c4: 42 00 02 91 	add	x2, x2, #128
+1000017c8: 6e d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+1000017cc: a9 03 5b f8 	ldur	x9, [x29, #-80]
+1000017d0: a8 83 5a f8 	ldur	x8, [x29, #-88]
+1000017d4: 08 0d 40 39 	ldrb	w8, [x8, #3]
+1000017d8: e8 63 00 b9 	str	w8, [sp, #96]
+1000017dc: 88 00 80 52 	mov	w8, #4
+1000017e0: 08 01 09 eb 	subs	x8, x8, x9
+1000017e4: 03 01 00 54 	b.lo	0x100001804 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x110>
+1000017e8: 1a 00 00 14 	b	0x100001850 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x15c>
+1000017ec: a1 03 5b f8 	ldur	x1, [x29, #-80]
+1000017f0: 68 00 80 52 	mov	w8, #3
+1000017f4: e0 03 08 aa 	mov	x0, x8
+1000017f8: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x220>
+1000017fc: 42 60 02 91 	add	x2, x2, #152
+100001800: 60 d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001804: e9 63 40 b9 	ldr	w9, [sp, #96]
+100001808: ea 67 40 b9 	ldr	w10, [sp, #100]
+10000180c: eb 6b 40 b9 	ldr	w11, [sp, #104]
+100001810: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001814: 08 11 40 39 	ldrb	w8, [x8, #4]
+100001818: ab e3 1b 38 	sturb	w11, [x29, #-66]
+10000181c: aa f3 1b 38 	sturb	w10, [x29, #-65]
+100001820: a9 03 1c 38 	sturb	w9, [x29, #-64]
+100001824: a8 13 1c 38 	sturb	w8, [x29, #-63]
+100001828: a8 e3 5b b8 	ldur	w8, [x29, #-66]
+10000182c: a8 83 1e b8 	stur	w8, [x29, #-24]
+100001830: a0 83 5e b8 	ldur	w0, [x29, #-24]
+100001834: ff fe ff 97 	bl	0x100001430 <__ZN4core3num21_$LT$impl$u20$u32$GT$13from_le_bytes17h984f7b7e99d96bbaE>
+100001838: a9 03 5b f8 	ldur	x9, [x29, #-80]
+10000183c: e0 5f 00 b9 	str	w0, [sp, #92]
+100001840: a8 00 80 52 	mov	w8, #5
+100001844: 08 01 09 eb 	subs	x8, x8, x9
+100001848: 03 01 00 54 	b.lo	0x100001868 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x174>
+10000184c: 0f 00 00 14 	b	0x100001888 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x194>
+100001850: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001854: 88 00 80 52 	mov	w8, #4
+100001858: e0 03 08 aa 	mov	x0, x8
+10000185c: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x284>
+100001860: 42 c0 02 91 	add	x2, x2, #176
+100001864: 47 d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001868: a9 03 5b f8 	ldur	x9, [x29, #-80]
+10000186c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001870: 08 15 40 39 	ldrb	w8, [x8, #5]
+100001874: e8 5b 00 b9 	str	w8, [sp, #88]
+100001878: c8 00 80 52 	mov	w8, #6
+10000187c: 08 01 09 eb 	subs	x8, x8, x9
+100001880: 03 01 00 54 	b.lo	0x1000018a0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x1ac>
+100001884: 0f 00 00 14 	b	0x1000018c0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x1cc>
+100001888: a1 03 5b f8 	ldur	x1, [x29, #-80]
+10000188c: a8 00 80 52 	mov	w8, #5
+100001890: e0 03 08 aa 	mov	x0, x8
+100001894: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x2bc>
+100001898: 42 20 03 91 	add	x2, x2, #200
+10000189c: 39 d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+1000018a0: a9 03 5b f8 	ldur	x9, [x29, #-80]
+1000018a4: a8 83 5a f8 	ldur	x8, [x29, #-88]
+1000018a8: 08 19 40 39 	ldrb	w8, [x8, #6]
+1000018ac: e8 57 00 b9 	str	w8, [sp, #84]
+1000018b0: e8 00 80 52 	mov	w8, #7
+1000018b4: 08 01 09 eb 	subs	x8, x8, x9
+1000018b8: 03 01 00 54 	b.lo	0x1000018d8 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x1e4>
+1000018bc: 0f 00 00 14 	b	0x1000018f8 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x204>
+1000018c0: a1 03 5b f8 	ldur	x1, [x29, #-80]
+1000018c4: c8 00 80 52 	mov	w8, #6
+1000018c8: e0 03 08 aa 	mov	x0, x8
+1000018cc: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x2f4>
+1000018d0: 42 80 03 91 	add	x2, x2, #224
+1000018d4: 2b d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+1000018d8: a9 03 5b f8 	ldur	x9, [x29, #-80]
+1000018dc: a8 83 5a f8 	ldur	x8, [x29, #-88]
+1000018e0: 08 1d 40 39 	ldrb	w8, [x8, #7]
+1000018e4: e8 53 00 b9 	str	w8, [sp, #80]
+1000018e8: 08 01 80 52 	mov	w8, #8
+1000018ec: 08 01 09 eb 	subs	x8, x8, x9
+1000018f0: 03 01 00 54 	b.lo	0x100001910 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x21c>
+1000018f4: 0f 00 00 14 	b	0x100001930 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x23c>
+1000018f8: a1 03 5b f8 	ldur	x1, [x29, #-80]
+1000018fc: e8 00 80 52 	mov	w8, #7
+100001900: e0 03 08 aa 	mov	x0, x8
+100001904: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x32c>
+100001908: 42 e0 03 91 	add	x2, x2, #248
+10000190c: 1d d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001910: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001914: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001918: 08 21 40 39 	ldrb	w8, [x8, #8]
+10000191c: e8 4f 00 b9 	str	w8, [sp, #76]
+100001920: 28 01 80 52 	mov	w8, #9
+100001924: 08 01 09 eb 	subs	x8, x8, x9
+100001928: 03 01 00 54 	b.lo	0x100001948 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x254>
+10000192c: 0f 00 00 14 	b	0x100001968 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x274>
+100001930: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001934: 08 01 80 52 	mov	w8, #8
+100001938: e0 03 08 aa 	mov	x0, x8
+10000193c: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x364>
+100001940: 42 40 04 91 	add	x2, x2, #272
+100001944: 0f d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001948: a9 03 5b f8 	ldur	x9, [x29, #-80]
+10000194c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001950: 08 25 40 39 	ldrb	w8, [x8, #9]
+100001954: e8 4b 00 b9 	str	w8, [sp, #72]
+100001958: 48 01 80 52 	mov	w8, #10
+10000195c: 08 01 09 eb 	subs	x8, x8, x9
+100001960: 03 01 00 54 	b.lo	0x100001980 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x28c>
+100001964: 0f 00 00 14 	b	0x1000019a0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x2ac>
+100001968: a1 03 5b f8 	ldur	x1, [x29, #-80]
+10000196c: 28 01 80 52 	mov	w8, #9
+100001970: e0 03 08 aa 	mov	x0, x8
+100001974: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x39c>
+100001978: 42 a0 04 91 	add	x2, x2, #296
+10000197c: 01 d8 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001980: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001984: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001988: 08 29 40 39 	ldrb	w8, [x8, #10]
+10000198c: e8 47 00 b9 	str	w8, [sp, #68]
+100001990: 68 01 80 52 	mov	w8, #11
+100001994: 08 01 09 eb 	subs	x8, x8, x9
+100001998: 03 01 00 54 	b.lo	0x1000019b8 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x2c4>
+10000199c: 0f 00 00 14 	b	0x1000019d8 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x2e4>
+1000019a0: a1 03 5b f8 	ldur	x1, [x29, #-80]
+1000019a4: 48 01 80 52 	mov	w8, #10
+1000019a8: e0 03 08 aa 	mov	x0, x8
+1000019ac: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x3d4>
+1000019b0: 42 00 05 91 	add	x2, x2, #320
+1000019b4: f3 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+1000019b8: a9 03 5b f8 	ldur	x9, [x29, #-80]
+1000019bc: a8 83 5a f8 	ldur	x8, [x29, #-88]
+1000019c0: 08 2d 40 39 	ldrb	w8, [x8, #11]
+1000019c4: e8 43 00 b9 	str	w8, [sp, #64]
+1000019c8: 88 01 80 52 	mov	w8, #12
+1000019cc: 08 01 09 eb 	subs	x8, x8, x9
+1000019d0: 03 01 00 54 	b.lo	0x1000019f0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x2fc>
+1000019d4: 0f 00 00 14 	b	0x100001a10 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x31c>
+1000019d8: a1 03 5b f8 	ldur	x1, [x29, #-80]
+1000019dc: 68 01 80 52 	mov	w8, #11
+1000019e0: e0 03 08 aa 	mov	x0, x8
+1000019e4: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x40c>
+1000019e8: 42 60 05 91 	add	x2, x2, #344
+1000019ec: e5 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+1000019f0: a9 03 5b f8 	ldur	x9, [x29, #-80]
+1000019f4: a8 83 5a f8 	ldur	x8, [x29, #-88]
+1000019f8: 08 31 40 39 	ldrb	w8, [x8, #12]
+1000019fc: e8 3f 00 b9 	str	w8, [sp, #60]
+100001a00: a8 01 80 52 	mov	w8, #13
+100001a04: 08 01 09 eb 	subs	x8, x8, x9
+100001a08: 03 01 00 54 	b.lo	0x100001a28 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x334>
+100001a0c: 0f 00 00 14 	b	0x100001a48 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x354>
+100001a10: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001a14: 88 01 80 52 	mov	w8, #12
+100001a18: e0 03 08 aa 	mov	x0, x8
+100001a1c: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x444>
+100001a20: 42 c0 05 91 	add	x2, x2, #368
+100001a24: d7 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001a28: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001a2c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001a30: 08 35 40 39 	ldrb	w8, [x8, #13]
+100001a34: e8 3b 00 b9 	str	w8, [sp, #56]
+100001a38: c8 01 80 52 	mov	w8, #14
+100001a3c: 08 01 09 eb 	subs	x8, x8, x9
+100001a40: 03 01 00 54 	b.lo	0x100001a60 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x36c>
+100001a44: 0f 00 00 14 	b	0x100001a80 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x38c>
+100001a48: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001a4c: a8 01 80 52 	mov	w8, #13
+100001a50: e0 03 08 aa 	mov	x0, x8
+100001a54: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x47c>
+100001a58: 42 20 06 91 	add	x2, x2, #392
+100001a5c: c9 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001a60: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001a64: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001a68: 08 39 40 39 	ldrb	w8, [x8, #14]
+100001a6c: e8 37 00 b9 	str	w8, [sp, #52]
+100001a70: e8 01 80 52 	mov	w8, #15
+100001a74: 08 01 09 eb 	subs	x8, x8, x9
+100001a78: 03 01 00 54 	b.lo	0x100001a98 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x3a4>
+100001a7c: 0f 00 00 14 	b	0x100001ab8 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x3c4>
+100001a80: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001a84: c8 01 80 52 	mov	w8, #14
+100001a88: e0 03 08 aa 	mov	x0, x8
+100001a8c: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x4b4>
+100001a90: 42 80 06 91 	add	x2, x2, #416
+100001a94: bb d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001a98: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001a9c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001aa0: 08 3d 40 39 	ldrb	w8, [x8, #15]
+100001aa4: e8 33 00 b9 	str	w8, [sp, #48]
+100001aa8: 08 02 80 52 	mov	w8, #16
+100001aac: 08 01 09 eb 	subs	x8, x8, x9
+100001ab0: 03 01 00 54 	b.lo	0x100001ad0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x3dc>
+100001ab4: 0f 00 00 14 	b	0x100001af0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x3fc>
+100001ab8: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001abc: e8 01 80 52 	mov	w8, #15
+100001ac0: e0 03 08 aa 	mov	x0, x8
+100001ac4: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x4ec>
+100001ac8: 42 e0 06 91 	add	x2, x2, #440
+100001acc: ad d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001ad0: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001ad4: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001ad8: 08 41 40 39 	ldrb	w8, [x8, #16]
+100001adc: e8 2f 00 b9 	str	w8, [sp, #44]
+100001ae0: 28 02 80 52 	mov	w8, #17
+100001ae4: 08 01 09 eb 	subs	x8, x8, x9
+100001ae8: 03 01 00 54 	b.lo	0x100001b08 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x414>
+100001aec: 0f 00 00 14 	b	0x100001b28 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x434>
+100001af0: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001af4: 08 02 80 52 	mov	w8, #16
+100001af8: e0 03 08 aa 	mov	x0, x8
+100001afc: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x524>
+100001b00: 42 40 07 91 	add	x2, x2, #464
+100001b04: 9f d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001b08: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001b0c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001b10: 08 45 40 39 	ldrb	w8, [x8, #17]
+100001b14: e8 2b 00 b9 	str	w8, [sp, #40]
+100001b18: 48 02 80 52 	mov	w8, #18
+100001b1c: 08 01 09 eb 	subs	x8, x8, x9
+100001b20: 03 01 00 54 	b.lo	0x100001b40 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x44c>
+100001b24: 0f 00 00 14 	b	0x100001b60 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x46c>
+100001b28: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001b2c: 28 02 80 52 	mov	w8, #17
+100001b30: e0 03 08 aa 	mov	x0, x8
+100001b34: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x55c>
+100001b38: 42 a0 07 91 	add	x2, x2, #488
+100001b3c: 91 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001b40: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001b44: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001b48: 08 49 40 39 	ldrb	w8, [x8, #18]
+100001b4c: e8 27 00 b9 	str	w8, [sp, #36]
+100001b50: 68 02 80 52 	mov	w8, #19
+100001b54: 08 01 09 eb 	subs	x8, x8, x9
+100001b58: 03 01 00 54 	b.lo	0x100001b78 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x484>
+100001b5c: 0f 00 00 14 	b	0x100001b98 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x4a4>
+100001b60: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001b64: 48 02 80 52 	mov	w8, #18
+100001b68: e0 03 08 aa 	mov	x0, x8
+100001b6c: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x594>
+100001b70: 42 00 08 91 	add	x2, x2, #512
+100001b74: 83 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001b78: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001b7c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001b80: 08 4d 40 39 	ldrb	w8, [x8, #19]
+100001b84: e8 23 00 b9 	str	w8, [sp, #32]
+100001b88: 88 02 80 52 	mov	w8, #20
+100001b8c: 08 01 09 eb 	subs	x8, x8, x9
+100001b90: 03 01 00 54 	b.lo	0x100001bb0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x4bc>
+100001b94: 0f 00 00 14 	b	0x100001bd0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x4dc>
+100001b98: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001b9c: 68 02 80 52 	mov	w8, #19
+100001ba0: e0 03 08 aa 	mov	x0, x8
+100001ba4: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x5cc>
+100001ba8: 42 60 08 91 	add	x2, x2, #536
+100001bac: 75 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001bb0: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001bb4: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001bb8: 08 51 40 39 	ldrb	w8, [x8, #20]
+100001bbc: e8 1f 00 b9 	str	w8, [sp, #28]
+100001bc0: a8 02 80 52 	mov	w8, #21
+100001bc4: 08 01 09 eb 	subs	x8, x8, x9
+100001bc8: 03 01 00 54 	b.lo	0x100001be8 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x4f4>
+100001bcc: 0f 00 00 14 	b	0x100001c08 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x514>
+100001bd0: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001bd4: 88 02 80 52 	mov	w8, #20
+100001bd8: e0 03 08 aa 	mov	x0, x8
+100001bdc: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x604>
+100001be0: 42 c0 08 91 	add	x2, x2, #560
+100001be4: 67 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001be8: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001bec: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001bf0: 08 55 40 39 	ldrb	w8, [x8, #21]
+100001bf4: e8 1b 00 b9 	str	w8, [sp, #24]
+100001bf8: c8 02 80 52 	mov	w8, #22
+100001bfc: 08 01 09 eb 	subs	x8, x8, x9
+100001c00: 03 01 00 54 	b.lo	0x100001c20 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x52c>
+100001c04: 31 00 00 14 	b	0x100001cc8 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x5d4>
+100001c08: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001c0c: a8 02 80 52 	mov	w8, #21
+100001c10: e0 03 08 aa 	mov	x0, x8
+100001c14: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x63c>
+100001c18: 42 20 09 91 	add	x2, x2, #584
+100001c1c: 59 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001c20: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001c24: ea 1b 40 b9 	ldr	w10, [sp, #24]
+100001c28: eb 1f 40 b9 	ldr	w11, [sp, #28]
+100001c2c: ec 23 40 b9 	ldr	w12, [sp, #32]
+100001c30: ed 27 40 b9 	ldr	w13, [sp, #36]
+100001c34: ee 2b 40 b9 	ldr	w14, [sp, #40]
+100001c38: ef 2f 40 b9 	ldr	w15, [sp, #44]
+100001c3c: f0 33 40 b9 	ldr	w16, [sp, #48]
+100001c40: f1 37 40 b9 	ldr	w17, [sp, #52]
+100001c44: e0 3b 40 b9 	ldr	w0, [sp, #56]
+100001c48: e1 3f 40 b9 	ldr	w1, [sp, #60]
+100001c4c: e2 43 40 b9 	ldr	w2, [sp, #64]
+100001c50: e3 47 40 b9 	ldr	w3, [sp, #68]
+100001c54: e4 4b 40 b9 	ldr	w4, [sp, #72]
+100001c58: e5 4f 40 b9 	ldr	w5, [sp, #76]
+100001c5c: e6 53 40 b9 	ldr	w6, [sp, #80]
+100001c60: e7 57 40 b9 	ldr	w7, [sp, #84]
+100001c64: f3 5b 40 b9 	ldr	w19, [sp, #88]
+100001c68: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001c6c: 08 59 40 39 	ldrb	w8, [x8, #22]
+100001c70: b3 23 1c 38 	sturb	w19, [x29, #-62]
+100001c74: a7 33 1c 38 	sturb	w7, [x29, #-61]
+100001c78: a6 43 1c 38 	sturb	w6, [x29, #-60]
+100001c7c: a5 53 1c 38 	sturb	w5, [x29, #-59]
+100001c80: a4 63 1c 38 	sturb	w4, [x29, #-58]
+100001c84: a3 73 1c 38 	sturb	w3, [x29, #-57]
+100001c88: a2 83 1c 38 	sturb	w2, [x29, #-56]
+100001c8c: a1 93 1c 38 	sturb	w1, [x29, #-55]
+100001c90: a0 a3 1c 38 	sturb	w0, [x29, #-54]
+100001c94: b1 b3 1c 38 	sturb	w17, [x29, #-53]
+100001c98: b0 c3 1c 38 	sturb	w16, [x29, #-52]
+100001c9c: af d3 1c 38 	sturb	w15, [x29, #-51]
+100001ca0: ae e3 1c 38 	sturb	w14, [x29, #-50]
+100001ca4: ad f3 1c 38 	sturb	w13, [x29, #-49]
+100001ca8: ac 03 1d 38 	sturb	w12, [x29, #-48]
+100001cac: ab 13 1d 38 	sturb	w11, [x29, #-47]
+100001cb0: aa 23 1d 38 	sturb	w10, [x29, #-46]
+100001cb4: a8 33 1d 38 	sturb	w8, [x29, #-45]
+100001cb8: e8 02 80 52 	mov	w8, #23
+100001cbc: 08 01 09 eb 	subs	x8, x8, x9
+100001cc0: 03 01 00 54 	b.lo	0x100001ce0 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x5ec>
+100001cc4: 0f 00 00 14 	b	0x100001d00 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x60c>
+100001cc8: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001ccc: c8 02 80 52 	mov	w8, #22
+100001cd0: e0 03 08 aa 	mov	x0, x8
+100001cd4: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x6fc>
+100001cd8: 42 80 09 91 	add	x2, x2, #608
+100001cdc: 29 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001ce0: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001ce4: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001ce8: 08 5d 40 39 	ldrb	w8, [x8, #23]
+100001cec: e8 17 00 b9 	str	w8, [sp, #20]
+100001cf0: 08 03 80 52 	mov	w8, #24
+100001cf4: 08 01 09 eb 	subs	x8, x8, x9
+100001cf8: 03 01 00 54 	b.lo	0x100001d18 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x624>
+100001cfc: 16 00 00 14 	b	0x100001d54 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x660>
+100001d00: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001d04: e8 02 80 52 	mov	w8, #23
+100001d08: e0 03 08 aa 	mov	x0, x8
+100001d0c: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test10cast_frame17h3e81fec0f5a8b7cbE+0x8>
+100001d10: 42 e0 09 91 	add	x2, x2, #632
+100001d14: 1b d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001d18: e9 17 40 b9 	ldr	w9, [sp, #20]
+100001d1c: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001d20: 08 61 40 39 	ldrb	w8, [x8, #24]
+100001d24: a9 43 1d 38 	sturb	w9, [x29, #-44]
+100001d28: a8 53 1d 38 	sturb	w8, [x29, #-43]
+100001d2c: a8 43 5d 78 	ldurh	w8, [x29, #-44]
+100001d30: a8 c3 1e 78 	sturh	w8, [x29, #-20]
+100001d34: a0 c3 5e 78 	ldurh	w0, [x29, #-20]
+100001d38: b7 fd ff 97 	bl	0x100001414 <__ZN4core3num21_$LT$impl$u20$u16$GT$13from_le_bytes17hb5291db1b8327474E>
+100001d3c: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001d40: e0 13 00 b9 	str	w0, [sp, #16]
+100001d44: 28 03 80 52 	mov	w8, #25
+100001d48: 08 01 09 eb 	subs	x8, x8, x9
+100001d4c: 03 01 00 54 	b.lo	0x100001d6c <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x678>
+100001d50: 0f 00 00 14 	b	0x100001d8c <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x698>
+100001d54: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001d58: 08 03 80 52 	mov	w8, #24
+100001d5c: e0 03 08 aa 	mov	x0, x8
+100001d60: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x38>
+100001d64: 42 40 0a 91 	add	x2, x2, #656
+100001d68: 06 d7 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001d6c: a9 03 5b f8 	ldur	x9, [x29, #-80]
+100001d70: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001d74: 08 65 40 39 	ldrb	w8, [x8, #25]
+100001d78: e8 0f 00 b9 	str	w8, [sp, #12]
+100001d7c: 48 03 80 52 	mov	w8, #26
+100001d80: 08 01 09 eb 	subs	x8, x8, x9
+100001d84: 03 01 00 54 	b.lo	0x100001da4 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x6b0>
+100001d88: 20 00 00 14 	b	0x100001e08 <__ZN9cast_test5Frame10from_slice17ha2eebecae16e0527E+0x714>
+100001d8c: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001d90: 28 03 80 52 	mov	w8, #25
+100001d94: e0 03 08 aa 	mov	x0, x8
+100001d98: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0x70>
+100001d9c: 42 a0 0a 91 	add	x2, x2, #680
+100001da0: f8 d6 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+100001da4: e9 0f 40 b9 	ldr	w9, [sp, #12]
+100001da8: a8 83 5a f8 	ldur	x8, [x29, #-88]
+100001dac: 08 69 40 39 	ldrb	w8, [x8, #26]
+100001db0: a9 63 1d 38 	sturb	w9, [x29, #-42]
+100001db4: a8 73 1d 38 	sturb	w8, [x29, #-41]
+100001db8: a8 63 5d 78 	ldurh	w8, [x29, #-42]
+100001dbc: a8 e3 1e 78 	sturh	w8, [x29, #-18]
+100001dc0: a0 e3 5e 78 	ldurh	w0, [x29, #-18]
+100001dc4: 94 fd ff 97 	bl	0x100001414 <__ZN4core3num21_$LT$impl$u20$u16$GT$13from_le_bytes17hb5291db1b8327474E>
+100001dc8: ab c3 59 b8 	ldur	w11, [x29, #-100]
+100001dcc: ea 5f 40 b9 	ldr	w10, [sp, #92]
+100001dd0: e9 13 40 b9 	ldr	w9, [sp, #16]
+100001dd4: a8 03 5a f8 	ldur	x8, [x29, #-96]
+100001dd8: 0b 01 00 39 	strb	w11, [x8]
+100001ddc: 0a 05 00 b9 	str	w10, [x8, #4]
+100001de0: a0 23 dc 3c 	ldur	q0, [x29, #-62]
+100001de4: 00 81 80 3c 	stur	q0, [x8, #8]
+100001de8: aa 23 5d 78 	ldurh	w10, [x29, #-46]
+100001dec: 0a 31 00 79 	strh	w10, [x8, #24]
+100001df0: 09 35 00 79 	strh	w9, [x8, #26]
+100001df4: 00 39 00 79 	strh	w0, [x8, #28]
+100001df8: fd 7b 4d a9 	ldp	x29, x30, [sp, #208]
+100001dfc: f4 4f 4c a9 	ldp	x20, x19, [sp, #192]
+100001e00: ff 83 03 91 	add	sp, sp, #224
+100001e04: c0 03 5f d6 	ret
+100001e08: a1 03 5b f8 	ldur	x1, [x29, #-80]
+100001e0c: 48 03 80 52 	mov	w8, #26
+100001e10: e0 03 08 aa 	mov	x0, x8
+100001e14: 22 02 00 f0 	adrp	x2, 0x100048000 <__ZN9cast_test21test_safe_deserialize17h69c4a396a427dbd5E+0xec>
+100001e18: 42 00 0b 91 	add	x2, x2, #704
+100001e1c: d9 d6 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>

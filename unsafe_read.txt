@@ -1,0 +1,131 @@
+0000000100002028 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE>:
+100002028: ff 43 05 d1 	sub	sp, sp, #336
+10000202c: fc 6f 13 a9 	stp	x28, x27, [sp, #304]
+100002030: fd 7b 14 a9 	stp	x29, x30, [sp, #320]
+100002034: fd 03 05 91 	add	x29, sp, #320
+100002038: e0 2b 00 f9 	str	x0, [sp, #80]
+10000203c: e1 2f 00 f9 	str	x1, [sp, #88]
+100002040: e2 33 00 f9 	str	x2, [sp, #96]
+100002044: e3 37 00 f9 	str	x3, [sp, #104]
+100002048: e0 4b 00 f9 	str	x0, [sp, #144]
+10000204c: e1 4f 00 f9 	str	x1, [sp, #152]
+100002050: e2 53 00 f9 	str	x2, [sp, #160]
+100002054: e3 57 00 f9 	str	x3, [sp, #168]
+100002058: 00 00 80 d2 	mov	x0, #0
+10000205c: 08 80 80 52 	mov	w8, #1024
+100002060: e1 03 08 aa 	mov	x1, x8
+100002064: 84 04 00 94 	bl	0x100003274 <__ZN63_$LT$I$u20$as$u20$core..iter..traits..collect..IntoIterator$GT$9into_iter17hfcfff7b0266e0e24E>
+100002068: e0 3b 00 f9 	str	x0, [sp, #112]
+10000206c: e1 3f 00 f9 	str	x1, [sp, #120]
+100002070: 01 00 00 14 	b	0x100002074 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x4c>
+100002074: e0 c3 01 91 	add	x0, sp, #112
+100002078: 76 04 00 94 	bl	0x100003250 <__ZN4core4iter5range101_$LT$impl$u20$core..iter..traits..iterator..Iterator$u20$for$u20$core..ops..range..Range$LT$A$GT$$GT$4next17h6a23869d7432d534E>
+10000207c: e0 43 00 f9 	str	x0, [sp, #128]
+100002080: e1 47 00 f9 	str	x1, [sp, #136]
+100002084: e8 43 40 f9 	ldr	x8, [sp, #128]
+100002088: 88 01 00 36 	tbz	w8, #0, 0x1000020b8 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x90>
+10000208c: 01 00 00 14 	b	0x100002090 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x68>
+100002090: e9 47 40 f9 	ldr	x9, [sp, #136]
+100002094: e9 23 00 f9 	str	x9, [sp, #64]
+100002098: a9 03 17 f8 	stur	x9, [x29, #-144]
+10000209c: 08 04 80 52 	mov	w8, #32
+1000020a0: ea 03 08 aa 	mov	x10, x8
+1000020a4: 28 7d ca 9b 	umulh	x8, x9, x10
+1000020a8: 29 7d 0a 9b 	mul	x9, x9, x10
+1000020ac: e9 27 00 f9 	str	x9, [sp, #72]
+1000020b0: a8 01 00 b5 	cbnz	x8, 0x1000020e4 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0xbc>
+1000020b4: 05 00 00 14 	b	0x1000020c8 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0xa0>
+1000020b8: fd 7b 54 a9 	ldp	x29, x30, [sp, #320]
+1000020bc: fc 6f 53 a9 	ldp	x28, x27, [sp, #304]
+1000020c0: ff 43 05 91 	add	sp, sp, #336
+1000020c4: c0 03 5f d6 	ret
+1000020c8: e8 27 40 f9 	ldr	x8, [sp, #72]
+1000020cc: a8 83 17 f8 	stur	x8, [x29, #-136]
+1000020d0: 08 81 00 b1 	adds	x8, x8, #32
+1000020d4: e8 1f 00 f9 	str	x8, [sp, #56]
+1000020d8: e8 37 9f 1a 	cset	w8, hs
+1000020dc: a8 07 00 37 	tbnz	w8, #0, 0x1000021d0 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x1a8>
+1000020e0: 04 00 00 14 	b	0x1000020f0 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0xc8>
+1000020e4: 20 02 00 d0 	adrp	x0, 0x100048000 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x1d4>
+1000020e8: 00 e0 0c 91 	add	x0, x0, #824
+1000020ec: ce d6 00 94 	bl	0x100037c24 <__ZN4core9panicking11panic_const24panic_const_mul_overflow17h6caeac3bf111b72cE>
+1000020f0: e8 27 40 f9 	ldr	x8, [sp, #72]
+1000020f4: e9 1f 40 f9 	ldr	x9, [sp, #56]
+1000020f8: ea 37 40 f9 	ldr	x10, [sp, #104]
+1000020fc: eb 33 40 f9 	ldr	x11, [sp, #96]
+100002100: ab 83 18 f8 	stur	x11, [x29, #-120]
+100002104: aa 03 19 f8 	stur	x10, [x29, #-112]
+100002108: a8 83 19 f8 	stur	x8, [x29, #-104]
+10000210c: a9 03 1a f8 	stur	x9, [x29, #-96]
+100002110: a8 83 1b f8 	stur	x8, [x29, #-72]
+100002114: a9 03 1c f8 	stur	x9, [x29, #-64]
+100002118: ab 83 1c f8 	stur	x11, [x29, #-56]
+10000211c: aa 03 1d f8 	stur	x10, [x29, #-48]
+100002120: a9 83 1d f8 	stur	x9, [x29, #-40]
+100002124: a8 03 1e f8 	stur	x8, [x29, #-32]
+100002128: 2a 01 08 eb 	subs	x10, x9, x8
+10000212c: e9 17 00 f9 	str	x9, [sp, #40]
+100002130: e8 1b 00 f9 	str	x8, [sp, #48]
+100002134: 03 02 00 54 	b.lo	0x100002174 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x14c>
+100002138: 01 00 00 14 	b	0x10000213c <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x114>
+10000213c: e8 1f 40 f9 	ldr	x8, [sp, #56]
+100002140: e9 37 40 f9 	ldr	x9, [sp, #104]
+100002144: ea 27 40 f9 	ldr	x10, [sp, #72]
+100002148: 0a 01 0a eb 	subs	x10, x8, x10
+10000214c: aa 03 1b f8 	stur	x10, [x29, #-80]
+100002150: 2a 00 80 52 	mov	w10, #1
+100002154: aa 83 1a f8 	stur	x10, [x29, #-88]
+100002158: aa 03 5b f8 	ldur	x10, [x29, #-80]
+10000215c: ea 0f 00 f9 	str	x10, [sp, #24]
+100002160: aa 83 1e f8 	stur	x10, [x29, #-24]
+100002164: 09 01 09 eb 	subs	x9, x8, x9
+100002168: e8 13 00 f9 	str	x8, [sp, #32]
+10000216c: e8 00 00 54 	b.hi	0x100002188 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x160>
+100002170: 0b 00 00 14 	b	0x10000219c <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x174>
+100002174: e1 17 40 f9 	ldr	x1, [sp, #40]
+100002178: e0 1b 40 f9 	ldr	x0, [sp, #48]
+10000217c: 22 02 00 d0 	adrp	x2, 0x100048000 <__ZN9cast_test4main17hce123d65cba9c2b3E+0x90>
+100002180: 42 a0 0d 91 	add	x2, x2, #872
+100002184: 95 d6 00 94 	bl	0x100037bd8 <__ZN4core5slice5index22slice_index_order_fail17h1d9efe3670e787d1E>
+100002188: e1 37 40 f9 	ldr	x1, [sp, #104]
+10000218c: e0 13 40 f9 	ldr	x0, [sp, #32]
+100002190: 22 02 00 d0 	adrp	x2, 0x100048000 <__ZN9cast_test4main17hce123d65cba9c2b3E+0xa4>
+100002194: 42 a0 0d 91 	add	x2, x2, #872
+100002198: 8d d6 00 94 	bl	0x100037bcc <__ZN4core5slice5index24slice_end_index_len_fail17h658aaf9fdfc67c91E>
+10000219c: e1 0f 40 f9 	ldr	x1, [sp, #24]
+1000021a0: e8 33 40 f9 	ldr	x8, [sp, #96]
+1000021a4: e9 27 40 f9 	ldr	x9, [sp, #72]
+1000021a8: 00 01 09 8b 	add	x0, x8, x9
+1000021ac: 1d ff ff 97 	bl	0x100001e20 <__ZN9cast_test10cast_frame17h3e81fec0f5a8b7cbE>
+1000021b0: e9 2f 40 f9 	ldr	x9, [sp, #88]
+1000021b4: e8 23 40 f9 	ldr	x8, [sp, #64]
+1000021b8: e0 07 00 f9 	str	x0, [sp, #8]
+1000021bc: a0 03 18 f8 	stur	x0, [x29, #-128]
+1000021c0: 09 01 09 eb 	subs	x9, x8, x9
+1000021c4: e8 0b 00 f9 	str	x8, [sp, #16]
+1000021c8: a3 00 00 54 	b.lo	0x1000021dc <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x1b4>
+1000021cc: 09 00 00 14 	b	0x1000021f0 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x1c8>
+1000021d0: 20 02 00 d0 	adrp	x0, 0x100048000 <__ZN9cast_test4main17hce123d65cba9c2b3E+0xe4>
+1000021d4: 00 40 0d 91 	add	x0, x0, #848
+1000021d8: 86 d6 00 94 	bl	0x100037bf0 <__ZN4core9panicking11panic_const24panic_const_add_overflow17h94929c018ac82f19E>
+1000021dc: e9 2b 40 f9 	ldr	x9, [sp, #80]
+1000021e0: ea 23 40 f9 	ldr	x10, [sp, #64]
+1000021e4: e8 07 40 f9 	ldr	x8, [sp, #8]
+1000021e8: 28 79 2a f8 	str	x8, [x9, x10, lsl #3]
+1000021ec: a2 ff ff 17 	b	0x100002074 <__ZN9cast_test23test_unsafe_deserialize17ha6eb14866359d06fE+0x4c>
+1000021f0: e1 2f 40 f9 	ldr	x1, [sp, #88]
+1000021f4: e0 0b 40 f9 	ldr	x0, [sp, #16]
+1000021f8: 22 02 00 d0 	adrp	x2, 0x100048000 <__ZN9cast_test4main17hce123d65cba9c2b3E+0x10c>
+1000021fc: 42 00 0e 91 	add	x2, x2, #896
+100002200: e0 d5 00 94 	bl	0x100037980 <__ZN4core9panicking18panic_bounds_check17h486908b9a487d47cE>
+
+0000000100001e20 <__ZN9cast_test10cast_frame17h3e81fec0f5a8b7cbE>:
+100001e20: ff 83 00 d1 	sub	sp, sp, #32
+100001e24: e8 03 00 aa 	mov	x8, x0
+100001e28: e8 03 00 f9 	str	x8, [sp]
+100001e2c: e1 07 00 f9 	str	x1, [sp, #8]
+100001e30: e8 03 00 aa 	mov	x8, x0
+100001e34: e8 0b 00 f9 	str	x8, [sp, #16]
+100001e38: e1 0f 00 f9 	str	x1, [sp, #24]
+100001e3c: ff 83 00 91 	add	sp, sp, #32
+100001e40: c0 03 5f d6 	ret
